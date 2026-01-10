@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"accessWidener": "pinkpetalcarpet.accesswidener",
+	"id": "pinkpetalcarpet",
+	"version": "${version}",
+	"name": "pinkpetalcarpet",
+	"description": "Makes Pink Petal blocks work like carpets",
+	"authors": [
+		"Partonetrain"
+	],
+	"contact": {
+		"sources": "https://github.com/Partonetrain/pinkpetalcarpet"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/pinkpetalcarpet/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"info.partonetrain.pinkpetalcarpet.Pinkpetalcarpet"
+		],
+		"client": [
+			"info.partonetrain.pinkpetalcarpet.PinkpetalcarpetClient"
+		]
+	},
+	"mixins": [
+		"pinkpetalcarpet.mixins.json",
+		{
+			"config": "pinkpetalcarpet.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": "*",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
